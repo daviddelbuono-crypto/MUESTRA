@@ -1,5 +1,5 @@
 # FORMATO: ID | PRECIO | DISPONIBLE (SI/NO) | LINK DE IMAGEN
-# Teléfono de WhatsApp del local para los pedidos: +5492281444444
+# Teléfono de WhatsApp del local para los pedidos: +000000000
 # Configuración
 ENVIO | 4000 | SI | -----
 
