@@ -1,7 +1,6 @@
 # FORMATO: ID | PRECIO | DISPONIBLE (SI/NO) | LINK DE IMAGEN
 # Teléfono de WhatsApp del local para los pedidos: +5492281444444
 # Configuración
-ENVIO | 4000 | SI | ---
 
 emp-carne | 1600 | SI | https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80
 emp-jyq | 1500 | SI | https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80
